@@ -1,0 +1,1 @@
+# Vitajte, na tejto webovej stránke nájdete všetky potrebné informácie ku príkazom, systémom a mechanikám SK:RP Roleplay botov.
